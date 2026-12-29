@@ -1,0 +1,1 @@
+{"name":"Glow Tracker","short_name":"Glow","start_url":"./","scope":"./","display":"standalone","background_color":"#0f0c10","theme_color":"#ffe3f0","icons":[{"src":"./glow.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
